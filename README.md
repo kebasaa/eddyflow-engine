@@ -1,8 +1,8 @@
+![EddyFlow: open-source eddy covariance flux processing](img/banner/banner.jpg)
+
 ![Fortran](https://img.shields.io/badge/Fortran-%23734F96.svg?style=for-the-badge&logo=fortran&logoColor=white)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![DOI](https://zenodo.org/badge/1274358482.svg)](https://doi.org/10.5281/zenodo.24011229)
-
-![EddyFlow Logo](img/app-logo.svg)
 
 # Welcome to EddyFlow
 
